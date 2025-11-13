@@ -2,7 +2,8 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
-import { ImageUploader } from './Components/ImageUploader'
+import { ImageUpload } from './Components/ImageUpload'
+
 
 
 function App() {
@@ -10,7 +11,7 @@ function App() {
 
   return (
     <>
-<ImageUploader/>
+       <ImageUpload/>
     </>
   )
 }
